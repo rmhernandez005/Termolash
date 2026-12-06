@@ -1,0 +1,173 @@
+/*================================*/
+/* Regina Hernandez*/
+/* Programacion y arquitectura de aplicaciones*/
+/* Entregable 4*/
+/*================================*/
+
+*{
+    margin:0;
+    padding:0;
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+/*Colores para el diseño de la pagina web*/
+
+:root {
+  --vainilla: #F5EBDD;
+  --dorado-pan: #D9A65A;
+  --caramelo: #B87945;
+  --chocolate: #4A2C24;
+  --cafe-tostado: #80604A;
+  --color-background: var(--vainilla); 
+  --page-gutter: 20px;                 
+}
+
+/*Estilo de cuerpo */
+
+body {
+  margin: 0;
+  font-family: "Schibsted Grotesk", sans-serif;
+  color: var(--chocolate);
+  background: var(--vainilla);
+  overflow-x: hidden;
+}
+
+
+/*Encabezado y menu de navegacion*/
+
+.site-header {
+  width: 100%;
+  min-height: 84px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 20;
+  background: var(--color-background);
+}
+
+/* DE LA MAESTRA */
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+/* DE LA MAESTRA */
+.header-maisondoree {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+
+/*logo-IMAGEN */
+
+.logo-maisondoree {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo-maisondoree img {
+  height: 80px;
+  width: auto;     
+  max-width: 200px; 
+  object-fit: contain;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.main-nav__link {
+  color: var(--cafe-tostado);  
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 250ms ease;
+}
+
+
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  color: var(--caramelo);      
+}
+
+
+/* Botón hamburguesa: se muestra solo en móvil. */
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--cafe-tostado);  
+  border-radius: 50%;
+  background: transparent;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+.menu-toggle__line {
+  width: 16px;
+  height: 1px;
+  background: var(--chocolate);  
+  transition: transform 200ms ease;
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:first-child {
+  transform: translateY(3px) rotate(45deg);
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:last-child {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+
+.mobile-nav {
+  position: absolute;
+  top: 84px;
+  right: var(--page-gutter);
+  z-index: 30;
+  min-width: 180px;
+  padding: 18px;
+  background: var(--vainilla);             
+  border: 1px solid var(--cafe-tostado);   
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+.mobile-nav a {
+  color: var(--chocolate); 
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
