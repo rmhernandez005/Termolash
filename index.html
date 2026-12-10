@@ -18,6 +18,8 @@
 
     <!--Enlaces para tipo de letras-->
 
+
+
     <!--Enlace para el estilo de los iconos -->
     <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
@@ -163,6 +165,41 @@
       </article>
 
       </section>
+
+      <!--===================== SECCION PARA SELECCIONAR LOS PRODUCTOS =====================-->
+
+      <div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i> Todos
+        </button>
+        <button class="category-pill" type="button" data-category="pastelesytartas" role="tab" aria-selected="false">
+          <i class="fa-solid fa-cake-candles" aria-hidden="true"></i> Pasteles y tartas
+        </button>
+        <button class="category-pill" type="button" data-category="panaderiayreposteria" role="tab" aria-selected="false">
+          <i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Panaderia y reposteria
+        </button>
+        <button class="category-pill" type="button" data-category="chocolateypostresespeciales" role="tab" aria-selected="false">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> Chocolate y postres especiales
+        </button>
+      </div>
+
+      <!--====================== SECCION PARA PROMOCIONES O NOTICIAS ======================-->
+
+      <!--======================= SECCION PARA EL CARRITO DE COMPRAS =======================-->
+
+      <section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Un mundo de dulces experiencias</h2>
+          <p>Suscríbete y descubre nuestras novedades, creaciones especiales y promociones exclusivas.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn-promo" type="submit">Suscribirme</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
 
   </main>
 
