@@ -51,6 +51,16 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+    <!--Icono para el carrito de compras-->
+    <div class="header-carry">
+
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+    
+
 
     <!-- MODAL para pantallas pequeñas -->
 
@@ -59,6 +69,7 @@
       <span class="menu-toggle__line"></span>
 
     </button>
+    </div>
     </div>
   </header>
 
@@ -179,13 +190,11 @@
           <i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Panaderia y reposteria
         </button>
         <button class="category-pill" type="button" data-category="chocolateypostresespeciales" role="tab" aria-selected="false">
-          <i class="fa-solid fa-heart" aria-hidden="true"></i> Chocolate y postres especiales
+          <i class="fa-solid fa-heart"" aria-hidden="true"></i> Chocolate y postres especiales
         </button>
       </div>
 
       <!--====================== SECCION PARA PROMOCIONES O NOTICIAS ======================-->
-
-      <!--======================= SECCION PARA EL CARRITO DE COMPRAS =======================-->
 
       <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
@@ -200,6 +209,12 @@
         <div id="formMessage" class="form-message"></div>
       </div>
     </section>
+
+      <!--======================= SECCION PARA EL CARRITO DE COMPRAS =======================-->
+
+      <div class="maisondoree-grid" id="maisondoree-grid"></div> 
+
+     
 
   </main>
 

@@ -187,3 +187,78 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Menú de productos de Maison Dorée//
+
+const menumaisondoree = [
+    {
+      id: 1,
+      nombre: "Le Chocolat",
+      categoria: "pasteles",
+      image: "img/1.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Delicioso pastel de chocolate con capas suaves y un intenso sabor a cacao.",
+      precio: 450
+    },
+    {
+      id: 2,
+      nombre: "Fraisier Maison",
+      categoria: "pasteles",
+      image: "img/2.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Pastel francés de fresas frescas, crema delicada y bizcocho esponjoso.",
+      precio: 390
+    },
+    {
+      id: 3,
+      nombre: "Tarta de frambuesa",
+      categoria: "pasteles",
+      image: "img/9.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Tarta artesanal con frambuesas frescas sobre una base crujiente y delicada",
+      precio: 145
+    },
+    {
+      id: 4,
+      nombre: "Tarta de frutas",
+      categoria: "pasteles",
+      image: "img/10.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Base de masa dulce rellena de crema pastelera y decorada con frutas frescas.",
+      precio: 155
+    },
+    {
+      id: 5,
+      nombre: "Mini Gateau de Chocolate",
+      categoria: "pasteles",
+      image: "img/12.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Delicioso pastel de chocolate con capas suaves y un intenso sabor a cacao.",
+      precio: 115
+    },
+    {
+      id: 6,
+      nombre: "Mille-feuille",
+      categoria: "pasteles",
+      image: "img/11.jpg",
+      etiqueta: "Pasteles y tartas",
+      descripcion: "Clásico postre francés de capas de hojaldre crujiente y crema suave.",
+      precio: 135
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];
